@@ -1,0 +1,203 @@
+.websitewhole {
+    background-color: #ff3333;
+    margin: center;
+    padding: 10px;
+}
+
+.blackwelcome {
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    background-color: black;
+    width: 1200px;
+    height: 50px;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 30px;
+    margin: auto;
+    padding: 5px;
+    color: white
+}
+
+.OSIRISSKWELCOME {
+    background-color: black;
+    width: 500px;
+    height: 100px;
+    text-align: center;
+    margin: auto;
+    margin-left: 360px;
+    font-size: 80px;
+}
+
+.introtext {
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+}
+
+.disclaimer {
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+}
+
+.title {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 30px;
+    margin: 5px;
+    padding: 5px;
+    color: white
+}
+
+.title2 {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+    margin: 5px;
+    padding: 5px;
+    color: white
+}
+
+.title3 {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    margin: 5px;
+    padding: 5px;
+    color: white
+}
+
+.title4 {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    margin: 5px;
+    padding: 5px;
+    color: white
+}
+
+.logo {
+    display: block;
+    margin-left: auto;
+    margin-right: 710px;
+    padding: 80px;
+    width: 40%;
+}
+
+.sticker {
+    width: 10%;
+    margin-left: 45.6%;
+    padding-bottom: 55px;
+}
+
+.text {
+    font-size: 20px;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white
+}
+
+.aftertitle {
+    margin: auto;
+    font-size: 50px;
+}
+
+.josephspin {
+    width: 20%;
+    height: 20%;
+    align-self: bottom;
+}
+
+.arrow {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 50px;
+    margin: 50px;
+    padding: 5px;
+    color: white
+}
+
+.textqoute {
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+    font-size: 30px;
+    width: 500px;
+    text-align: center;
+    padding: 1px;
+    margin-left: 1000px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white
+}
+
+.icon {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 80px;
+    width: 10%;
+    height: 10%;
+    float: left;
+}
+
+.links {
+    font-size: 50px;
+    width: 800px;
+    color: white;
+    text-align: center;
+    background-color: black;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 34.35%;
+}
+
+.projects {
+    font-size: 50px;
+    width: 800px;
+    color: white;
+    text-align: center;
+    background-color: black;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 34.35%;
+}
+
+.linkicons {
+    margin-left: 500px;
+    margin-right: 500px;
+    width: 80%;
+    height: 80%;
+    padding-left: 1px;
+    padding-right: 1px;
+    float: left;
+}
+
+#wip {
+    display: block;
+    margin-left: auto;
+    margin-right: 560px;
+    padding: 80px;
+    width: 40%;
+}
+
+.trademark {
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+    font-size: 50px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    margin-left: 440px;
+}
+
+.smiley {
+    margin-left: 1060px;
+    padding: 80px;
+    width: 254px;
+    height: 168px;
+}
+
+.smileydiv {
+    margin: auto;
+}
